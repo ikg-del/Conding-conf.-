@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coding Conf Ticket</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body class="bg-gradient">
+  <div id="form-container" class="form-box">
+    <h1 class="title">Your Journey to Coding Conf 2025 Starts Here!</h1>
+    <p class="subtitle">Secure your spot at next year's biggest coding conference.</p>
+  <input type="file" id="avatar" accept="image/*" class="input" aria-describedby="avatar-hint avatar-error" />
+  <span id="avatar-hint" class="hint">Max 2MB. JPG or PNG only.</span>
+  <span id="avatar-error" class="error-message hidden" aria-live="polite"></span>
+
+  <input type="text" id="fullname" placeholder="Full Name" class="input" aria-describedby="fullname-error" />
+  <span id="fullname-error" class="error-message hidden" aria-live="polite"></span>
+
+  <input type="email" id="email" placeholder="Email Address" class="input" aria-describedby="email-error" />
+  <span id="email-error" class="error-message hidden" aria-live="polite"></span>
+
+  <input type="text" id="github" placeholder="GitHub Username" class="input" aria-describedby="github-error" />
+  <span id="github-error" class="error-message hidden" aria-live="polite"></span>
+
+  <button id="generate" class="btn">Generate My Ticket</button>
+  </div>
+
+  <div id="ticket-container" class="ticket-box hidden">
+    <h2 class="ticket-title">Congrats, <span id="name-display"></span>!</h2>
+    <p>Your ticket is ready.</p>
+    <p class="ticket-email">We've emailed your ticket to <span id="email-display"></span></p>
+    <div class="ticket">
+      <h3 class="ticket-header">Coding Conf</h3>
+      <p class="ticket-details">Jan 31, 2025 / Austin, TX</p>
+      <div class="ticket-user">
+        <img id="avatar-display" src="" alt="avatar" class="avatar" />
+        <div>
+          <p id="name-display-card"></p>
+          <p id="github-display" class="ticket-github"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
